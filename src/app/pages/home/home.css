@@ -1,0 +1,95 @@
+
+
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.input-section {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+textarea{
+   /* Imagem de fundo */
+  background-image: url('../assets/img/osCrias.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(255, 255, 255, 0); /* Fundo semitransparente por cima */
+  /* Cor do texto (importante para contrastar com a imagem) */
+  color: white;
+  caret-color: white; /* Cor do cursor piscante */
+  font-family: Arial, sans-serif;
+
+  /* Para o fundo não atrapalhar a leitura */
+  text-shadow: 1px 1px 3px black; /* Sombra no texto */
+
+  
+}
+textarea, input {
+  
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.5rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.resultados {
+  margin-top: 2rem;
+}
+
+.grupo {
+  background-color: #484f551f;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.grupo h3 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.grupo ul {
+  list-style: none;
+  padding: 0;
+  
+}
+
+.grupo li {
+  padding: 0.3rem;
+  background-color: #ffffff;
+  color: #0a0a0a;
+  margin-bottom: 0.3rem;
+  border-radius: 4px;
+ 
+}
+
+.grupo li:last-child {
+  border-bottom: none;
+}

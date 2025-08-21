@@ -1,0 +1,36 @@
+<div class="container">
+  <h1>Sorteio dos Crias </h1>
+
+  <div class="input-section">
+    <label for="nomes">Digite os nomes (UM POR LINHA)</label>
+    <textarea
+      name="nomes"
+      [(ngModel)]="listaNomes"
+      placeholder="João&#10;Maria&#10;José&#10;BDM&#10;..."
+      rows="6"
+      cols="40"
+    ></textarea>
+  </div>
+
+  <div class="input-section">
+    <label for="numGrupos">Número de Grupos</label>
+    <input
+      type="number"
+      name="numGrupos"
+      [(ngModel)]="qtdGrupos"
+      min="1"
+    />
+  </div>
+
+  <button (click)="sortearGrupos()">Sortear Grupos</button>
+
+  <div class="result-section" *ngIf="grupos.length > 0">
+    <h2>Grupos Sorteados</h2>
+    <div *ngFor="let grupo of grupos; let i = index" class="grupo">
+      <h3>Grupo {{ i + 1 }}</h3>
+      <ul>
+        <li *ngFor="let nome of grupo">{{ nome }}</li>
+      </ul>
+    </div>
+  </div>
+</div>
